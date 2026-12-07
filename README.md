@@ -23,7 +23,6 @@ Repositorio de la actividad del **Bloque P2**. Cada componente del grupo ha crea
 | Tecla | Acción |
 |---|---|
 | 🏴 Bandera verde | Cargar / reiniciar el juego |
-| Botón **JUGAR** | Empezar la partida |
 | Espacio | Saltar |
 | Clic del ratón | Saltar |
 
