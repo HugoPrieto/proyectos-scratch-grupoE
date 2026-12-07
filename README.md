@@ -13,7 +13,7 @@ Repositorio de la actividad del **Bloque P2**. Cada componente del grupo ha crea
 ## Hugo Prieto Tárrega
 
 ### 🦖 Sequel Surfer
-![Captura de Sequel Surfer](https://uploads.scratch.mit.edu/get_image/project/1447530887_480x360.png)
+![Captura de Sequel Surfer](sequels%20surfer.png)
 
 **¿Qué es?** Un juego de plataformas infinito inspirado en el dinosaurio de Google Chrome. Controlas a un dinosaurio que debe esquivar cactus mientras recoge sequels.
 
