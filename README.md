@@ -94,7 +94,7 @@ Repositorio de la actividad del **Bloque P2**. Cada componente del grupo ha crea
 
 ## Carlos Bernabé Melo
 
-![Miniatura de Perrete espacial](perrete-espacial.png)
+![Miniatura de Perrete espacial](perrete_espacial_tn.png)
 
 ### 🐶🚀 Perrete espacial
 
