@@ -5,7 +5,7 @@ Repositorio de la actividad del **Bloque P2**. Cada componente del grupo ha crea
 ## Índice
 - [Hugo Prieto Tárrega](#hugo-prieto-tárrega)
 - [Guillermo Gimeno Baruque](#guillermo-gimeno-baruque)
-- [👉 Compañero 3](#compañero-3)
+- [Carlos Bernabé Melo](#carlosbmelo)
 - [👉 Compañero 4](#compañero-4)
 
 ---
@@ -94,7 +94,7 @@ Repositorio de la actividad del **Bloque P2**. Cada componente del grupo ha crea
 
 ## Carlos Bernabé Melo
 
-![Miniatura de Perrete espacial](perrete-espacial.png)
+![Miniatura de Perrete espacial](perrete_espacial_tn.png)
 
 ### 🐶🚀 Perrete espacial
 
