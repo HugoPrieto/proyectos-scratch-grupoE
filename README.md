@@ -92,12 +92,51 @@ Repositorio de la actividad del **Bloque P2**. Cada componente del grupo ha crea
 
 ---
 
+## Carlos Bernabé Melo
 
+![Miniatura de Perrete espacial](perrete-espacial.png)
 
----
+### 🐶🚀 Perrete espacial
 
-## 👉 Compañero 3
-_Pendiente_
+**¿Qué es?** Un juego de habilidad y exploración en el que controlas a un perro astronauta perdido en el espacio. El objetivo es atravesar un laberinto espacial esquivando los soles hasta conseguir regresar al planeta Tierra.
+
+**¿Para qué sirve?** Para entretenerse poniendo a prueba la orientación espacial, los reflejos, la coordinación y la capacidad de anticipación. A nivel de programación, se trabajan las variables, los condicionales, los bucles, los mensajes y la detección de colisiones.
+
+**Controles:**
+
+| Tecla | Acción |
+|---|---|
+| 🟢 Bandera verde | Iniciar / reiniciar el juego |
+| ↑ | Mover hacia arriba |
+| ↓ | Mover hacia abajo |
+| ← | Mover hacia la izquierda |
+| → | Mover hacia la derecha |
+| Barra espaciadora | Volver a la posición inicial |
+
+**Características:**
+- Laberinto espacial con paredes que el personaje no puede atravesar.
+- Sistema de 3 vidas.
+- Soles en movimiento que actúan como obstáculos.
+- Cada colisión con un sol supone la pérdida de una vida.
+- Pantallas personalizadas de **GAME OVER** y **VICTORIA**.
+- Música ambiental y estética gráfica de estilo arcade.
+
+**Posibles mejoras futuras:**
+- Incorporar diferentes niveles y laberintos de dificultad progresiva.
+- Añadir potenciadores de velocidad, invulnerabilidad y vidas adicionales.
+- Incorporar una clasificación basada en el tiempo empleado.
+- Añadir nuevos obstáculos, como meteoritos y agujeros negros.
+
+🔗 **Enlace al proyecto:** [Jugar a Perrete espacial en Scratch](https://scratch.mit.edu/projects/1448405064)
+
+**Notas y créditos:** Las ilustraciones de las pantallas de victoria y derrota han sido generadas con ChatGPT siguiendo una estética arcade de estilo pixel art.
+
+#### 📅 Diario semanal
+
+| Fecha | Trabajo realizado |
+|---|---|
+| 06/12/2026 | Diseño del laberinto e implementación del movimiento del personaje y la detección de colisiones con las paredes. |
+| 09/12/2026 | Finalización del juego: ambientación espacial, sistema de vidas, obstáculos, condiciones de victoria y derrota, música y pantallas finales. Redacción del README. |
 
 ---
 
