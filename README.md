@@ -140,5 +140,37 @@ Repositorio de la actividad del **Bloque P2**. Cada componente del grupo ha crea
 
 ---
 
-## 👉 Compañero 4
-_Pendiente_
+## Pablo Acebes
+
+### 🍉 Fruit Ninja
+![Captura de Fruit Ninja](fruit-ninja.png)
+
+**¿Qué es?** Un juego arcade de reflejos inspirado en el clásico *Fruit Ninja*. Controlas el filo de una espada con el ratón para cortar las frutas que salen lanzadas al aire antes de que caigan, evitando tocar las bombas.
+
+**¿Para qué sirve?** Para poner a prueba la rapidez visual y la coordinación intentando conseguir la máxima puntuación. A nivel de programación en Scratch, utiliza clones, variables, sensores del ratón, operadores aleatorios, mensajes y sonido.
+
+**Controles:**
+| Tecla / Acción | Función |
+|---|---|
+| 🏴 Bandera verde | Cargar / reiniciar el juego |
+| Ratón (mover / arrastrar) | Deslizar la espada |
+| Ratón (clickar) | Partir la fruta |
+
+**Características:**
+- Las frutas y las bombas se generan con posiciones y velocidades aleatorias.
+- Cada fruta cortada y suma **+1 punto**.
+- Penalización o fin de partida al cortar bombas o dejar caer frutas sin cortar.
+- Marcador de puntuación y efectos de sonido al cortar.
+
+**Posibles mejoras futuras:**
+- Sistema de combos al cortar varias frutas de un solo tajo.
+- Frutas especiales (ralentizar el tiempo, puntos dobles o vida extra).
+- Modos de juego adicionales (Clásico con vidas y Contrarreloj).
+
+🔗 **Enlace al proyecto:** [Jugar a Fruit Ninja en Scratch](https://scratch.mit.edu/projects/1447523751))
+
+#### 📅 Diario semanal
+| Fecha | Trabajo realizado |
+|---|---|
+| 03/12/2026 | Creación del repositorio del grupo. Elección de la idea del juego y creación del proyecto en Scratch. |
+| 09/12/2026 | Juego terminado (clones de frutas y bombas, corte con ratón y puntuación). Proyecto compartido en Scratch y redacción del README. |
