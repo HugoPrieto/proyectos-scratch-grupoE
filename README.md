@@ -5,7 +5,7 @@ Repositorio de la actividad del **Bloque P2**. Cada componente del grupo ha crea
 ## Índice
 - [Hugo Prieto Tárrega](#hugo-prieto-tárrega)
 - [Guillermo Gimeno Baruque](#guillermo-gimeno-baruque)
-- [Carlos Bernabé Melo](#Carlos-Bernabé)
+- [Carlos Bernabé Melo](#Carlos-Bernabé-melo)
 - [Pablo Acebes Calzada](#Pablo-Acebes)
 
 ---
