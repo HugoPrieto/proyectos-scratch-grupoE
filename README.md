@@ -6,7 +6,7 @@ Repositorio de la actividad del **Bloque P2**. Cada componente del grupo ha crea
 - [Hugo Prieto Tárrega](#hugo-prieto-tárrega)
 - [Guillermo Gimeno Baruque](#guillermo-gimeno-baruque)
 - [Carlos Bernabé Melo](#carlosbmelo)
-- [Pablo Acebes Calzada](#pablo24ac)
+- [Pablo Acebes Calzada](#Pablo-Acebes)
 
 ---
 
