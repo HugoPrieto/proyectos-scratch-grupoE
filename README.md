@@ -143,7 +143,7 @@ Repositorio de la actividad del **Bloque P2**. Cada componente del grupo ha crea
 ## Pablo Acebes
 
 ### 🍉 Fruit Ninja
-![Captura de Fruit Ninja](fruit-ninja.png)
+![Captura de Fruit Ninja](fruit-ninja-logo.jpeg)
 
 **¿Qué es?** Un juego arcade de reflejos inspirado en el clásico *Fruit Ninja*. Controlas el filo de una espada con el ratón para cortar las frutas que salen lanzadas al aire antes de que caigan, evitando tocar las bombas.
 
